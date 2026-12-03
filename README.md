@@ -41,6 +41,17 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 `entry.png` is a JPEG (1024×576 px, 133,381 bytes) — within the gate's limits
 of 1 MiB and 1024×1024 px.
 
+## Verification
+
+- The six facts on the image were checked live against the 3 December 2026
+  news cycle before it was drawn (Buffett and Caine both died on 1 Dec; the
+  Kyiv toll is the 8 killed in Kyiv confirmed by President Zelenskyy).
+- The image was read back after generating and again after resizing: every
+  headline and sub-line is spelled correctly and legible at 1024 px wide.
+- `main.ts` runs clean locally (`MAKEFUN_OUTPUT_DIR=out node main.ts`,
+  exit 0, no picture-cap warnings) and the copied file is byte-identical
+  to `entry.png` in this repository.
+
 ## License
 
 MIT — see `LICENSE`.
